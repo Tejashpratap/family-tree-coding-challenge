@@ -1,0 +1,15 @@
+# Working example from the challenge deck
+ADD_CHILD Flora Minerva Female
+GET_RELATIONSHIP Remus Maternal-Aunt
+GET_RELATIONSHIP Minerva Siblings
+
+# Sample test case 1: person doesn't exist yet when ADD_CHILD runs against them, then querying that same nonexistent person
+ADD_CHILD Luna Lola Female
+GET_RELATIONSHIP Luna Maternal-Aunt
+
+# Sample test case 2: mother is actually male -> addition fails; only child has no siblings
+ADD_CHILD Ted Bella Female
+GET_RELATIONSHIP Remus Siblings
+
+# Sample test case 3: sister-in-law via wives of siblings
+GET_RELATIONSHIP Lily Sister-In-Law
